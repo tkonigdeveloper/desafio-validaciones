@@ -1,0 +1,46 @@
+.cards-line{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.cards-line:hover{
+    cursor: pointer;
+}
+
+.active {
+    border: 2px solid red;
+}
+
+.cards{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+
+}
+
+.cards img{
+    width: 150px;
+    margin-bottom: 15px;
+}
+
+.card{
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    align-content: center;
+    flex-direction: column;
+    padding:15px;
+}
+
+.check{
+    display: flex;
+    align-items: center;
+    align-content: center;
+}
+
+button{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
